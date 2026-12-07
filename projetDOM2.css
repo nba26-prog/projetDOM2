@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: #83badf;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease;
+}
+
+#change-color-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #29c264;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #581be5;
+}
